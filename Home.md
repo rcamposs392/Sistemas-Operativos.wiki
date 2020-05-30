@@ -20,3 +20,11 @@ ps -aux: muestra procesos
 ps -aux | grep firefox: busca el proceso
 kill -9 PID: mata el proceso
 pstree: procesos jerarquicamente
+
+sudo su: entra a usuario root
+man is: muestra manual de ayuda
+tail -n (numero de lineas) + ruta: nos muestra el final del archivo y la cantidad de lineas que ingresé
+head -n (numero de lineas) + ruta: nos muestra el inicio del archivo y la cantidad de lineas que ingresé
+useradd: agregar usuarios
+sudo password (nombre de usuario): cambiar conntraseña de usuario
+history: muestra los comandos que hemos utilizado
