@@ -1,4 +1,4 @@
-Comandos básicos en Ubuntu 
+
 sudo: da permisos de admin al comando
 apt: paquete que permite instalar el software
 sudo apt update: verifica si hay actualizacion
@@ -20,7 +20,6 @@ ps -aux: muestra procesos
 ps -aux | grep firefox: busca el proceso
 kill -9 PID: mata el proceso
 pstree: procesos jerarquicamente
-
 sudo su: entra a usuario root
 man is: muestra manual de ayuda
 tail -n (numero de lineas) + ruta: nos muestra el final del archivo y la cantidad de lineas que ingresé
@@ -28,3 +27,9 @@ head -n (numero de lineas) + ruta: nos muestra el inicio del archivo y la cantid
 useradd: agregar usuarios
 sudo password (nombre de usuario): cambiar conntraseña de usuario
 history: muestra los comandos que hemos utilizado
+start-service (+nombre del servicio): comando para iniciar servicio en power shelll, también funciona en Fedora
+sudo fdisk -l: revisa que los HDD han sido creados UBUNTU
+sudo apt install mdadm: crea RAID 5 en UBUNTU
+
+
+
