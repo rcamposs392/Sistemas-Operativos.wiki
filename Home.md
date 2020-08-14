@@ -33,3 +33,4 @@ sudo apt install mdadm: crea RAID 5 en UBUNTU
 
 
 
+
