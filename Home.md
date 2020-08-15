@@ -30,6 +30,13 @@ history: muestra los comandos que hemos utilizado
 start-service (+nombre del servicio): comando para iniciar servicio en power shelll, también funciona en Fedora
 sudo fdisk -l: revisa que los HDD han sido creados UBUNTU
 sudo apt install mdadm: crea RAID 5 en UBUNTU
+cp: comando para copiar archivos y carpetas en Ubuntu
+more: leer archivos de texto en ubuntu
+df: comprobar espacio en discos
+clear: limpiar pantalla en Ubuntu
+rm: borra archivos en Ubuntu
+less: muestra salida en forma reducida
+
 
 
 
